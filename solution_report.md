@@ -22,7 +22,7 @@
 **Domain:** Healthcare — Hospital Emergency Department Operations
 
 **Organisation Profile:**  
-A mid-sized urban hospital handling 350–500 Emergency Department (ED) visits daily across three shifts. The hospital operates under chronic resource constraints — limited specialist availability, bed shortages, and high nurse-to-patient ratios.
+A mid-sized urban hospital handling 350–500 Emergency Department (ED) visits daily across three shifts. The hospital operates under chronic resource constraints — limited specialist availability, bed shortages, and high nurse-to-patient ratio.
 
 **Why Healthcare?**
 
