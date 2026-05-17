@@ -2,8 +2,6 @@
 ## Intelligent Patient Triage and Risk Stratification — Healthcare Domain
 
 **Part 4 | Module 5 — AI Solution Design for a Business Problem**  
-**Author:** AI Business Analyst  
-**Version:** 1.0
 
 ---
 
